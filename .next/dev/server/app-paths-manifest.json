@@ -1,0 +1,17 @@
+{
+  "/admin/page": "app/admin/page.js",
+  "/api/auth/send-otp/route": "app/api/auth/send-otp/route.js",
+  "/api/auth/verify-otp/route": "app/api/auth/verify-otp/route.js",
+  "/api/departments/[id]/route": "app/api/departments/[id]/route.js",
+  "/api/departments/route": "app/api/departments/route.js",
+  "/api/gifts/[id]/route": "app/api/gifts/[id]/route.js",
+  "/api/gifts/confirm-purchase/route": "app/api/gifts/confirm-purchase/route.js",
+  "/api/gifts/my-gifts/route": "app/api/gifts/my-gifts/route.js",
+  "/api/gifts/reserve/route": "app/api/gifts/reserve/route.js",
+  "/api/gifts/route": "app/api/gifts/route.js",
+  "/api/scrape-link/route": "app/api/scrape-link/route.js",
+  "/departamentos/[slug]/page": "app/departamentos/[slug]/page.js",
+  "/departamentos/page": "app/departamentos/page.js",
+  "/meus-presentes/page": "app/meus-presentes/page.js",
+  "/page": "app/page.js"
+}

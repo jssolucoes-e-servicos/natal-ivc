@@ -1,0 +1,212 @@
+{
+  "departments": [
+    {
+      "id": "dept-diaconato",
+      "slug": "diaconato",
+      "name": "Diaconato",
+      "description": "Itens para organização dos cultos, suporte às famílias, santa ceia e cuidado com a igreja.",
+      "imageUrl": "https://minio-server.jssolucoeseservicos.com.br/ivc-files/natal-departments/1.png"
+    },
+    {
+      "id": "dept-kids",
+      "slug": "recepcao",
+      "name": "Recepção",
+      "description": "Itens para auxiliar com a recepção e acolhimento.",
+      "imageUrl": "https://minio-server.jssolucoeseservicos.com.br/ivc-files/natal-departments/2.png"
+    },
+    {
+      "id": "dept-louvor",
+      "slug": "louvor",
+      "name": "Louvor",
+      "description": "Instrumentos para enriquecer o louvor e os cultos ao Senhor.",
+      "imageUrl": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "dept-midia",
+      "slug": "projecao",
+      "name": "Projeção",
+      "description": "Acessórios de vídeo, iluminação e fotografia para espalhar as boas novas através da internet.",
+      "imageUrl": "https://minio-server.jssolucoeseservicos.com.br/ivc-files/natal-departments/4.png"
+    },
+    {
+      "id": "dept-jovens",
+      "slug": "som",
+      "name": "Som",
+      "description": "Equipamentos para melhorar o som da igreja",
+      "imageUrl": "https://minio-server.jssolucoeseservicos.com.br/ivc-files/natal-departments/3.png"
+    },
+    {
+      "id": "dept-social",
+      "slug": "igreja",
+      "name": "Igreja VIVA",
+      "description": "",
+      "imageUrl": "https://images.unsplash.com/photo-1544027993-37dbfe43562a?auto=format&fit=crop&w=600&q=80"
+    }
+  ],
+  "gifts": [
+    {
+      "id": "gift-1795981147528",
+      "title": "Pc Gamer Completo  I7 3.4ghz 16gb Ssd 480gb 500w Monitor 19",
+      "description": "FINALMENTE, SEU PRIMEIRO SETUP COMPLETOQuer montar seu espaço para estudar, trabalhar e se divertir sem precisar procurar computador, monitor e periféricos separadamente?Este PC completo reúne Intel Core i7, 16GB de RAM, SSD 480GB, monitor 19",
+      "price": 1905,
+      "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_987505-MLB104305095498_012026-OO.png",
+      "externalUrl": "https://www.mercadolivre.com.br/pc-gamer-completo-i7-34ghz-16gb-ssd-480gb-500w-monitor-19/up/MLBU1986838950?pdp_filters=item_id%3AMLB4111977276#polycard_client=search-desktop&be_origin=searchv2&overlay_label=not_apply&search_layout=grid&position=22&type=product&tracking_id=f97a9748-c817-44e9-845c-3c9cd3768d0a&overlay_label_capability=not_apply&wid=MLB4111977276&sid=search",
+      "quantity": 1,
+      "departmentId": "dept-social",
+      "createdAt": "2026-11-29T19:39:07.528Z"
+    },
+    {
+      "id": "gift-1795981038198",
+      "title": "Impressora multifuncional Epson Ecotank L3250",
+      "description": "PRODUTO:   Nome: Impressora multifuncional Epson Ecotank L3250  Marca: Epson   DESCRIÇÃO:   Esta impressora multifuncional da linha Ecotank da Epson é ideal para uso doméstico ou para estudantes e profissionais que precisam imprimir a um custo menor. Com esta impressora compacta 3 em 1, você pode imprimir em cores, fotocopiar e digitalizar documentos ou imagens. A bandeja de entrada traseira tem capacidade para 100 folhas e suporta os formatos de papel mais comuns, como A4, carta e carta. A base do scanner suporta um tamanho máximo de folha A4/letra. Você pode integrar esta impressora à rede Wi-Fi local, conectar-se via USB de alta velocidade ou de um dispositivo móvel usando o Wi-Fi Direct e o aplicativo Epson Smart Panel. Os equipamentos Epson são projetados a partir de uma perspectiva sustentável, buscando baixo consumo de energia, maior durabilidade e minimização do desperdício.   CARACTERÍSTICAS PRINCIPAIS:   -Impressora de impacto de formato estreito.  -Tipo de impressão: Dot Matrix  -Sistema de alimentação de papel: fricção (frontal, traseiro), trator de pressão (frontal, traseiro), trator de reboque (frontal, inferior, traseiro), trator de arrastar e empurrar (frontal, traseiro), alimentador de folhas cortadas (opcional), suporte de rolo de papel (opcional)  -Tamanho do papel: largura: uma página 9.906 cm - 25.654 cm (3,9",
+      "price": 1299,
+      "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_933227-MLA118159600116_102026-OO.png",
+      "externalUrl": "https://www.mercadolivre.com.br/impressora-multifuncional-epson-ecotank-l3250/p/MLB45880631?pdp_filters=item_id%3AMLB5252642722#polycard_client=search-desktop&be_origin=searchv2&overlay_label=not_apply&search_layout=grid&position=5&type=product&tracking_id=640066db-c595-45e2-a47d-310eff1ca864&overlay_label_capability=not_apply&wid=MLB5252642722&sid=search",
+      "quantity": 1,
+      "departmentId": "dept-social",
+      "createdAt": "2026-11-29T19:37:18.198Z"
+    },
+    {
+      "id": "gift-1795980991928",
+      "title": "Micro-ondas LG 30L Prata Limpa Fácil - 127V",
+      "description": "Você não precisa ser um especialista para saber cozinhar, você só precisa de um micro-ondas da LG. Com a melhor tecnologia e design inovador, prepare-se para surpreender os seus amigos e familiares com preparações muito gostosas. Design inovador e acessóriosA liberdade é absoluta, porque pode levá-lo onde quiser quando você se mudar.Seu display permitirá que você seja mais preciso ao selecionar o tipo de comida, definir o tempo e a função para cozinhar. Além disso, possui um excelente sistema de segurança com fechadura especial para ás crianças da família.Capacidade e eficiênciaCom um volume de 30 litros você vai desfrutar das comidas para compartilhar com os seus amigos e familiares.Cuidado de energia garantidoA categoria “A” do seu micro-ondas permite que seu eletrodoméstico gaste aproximadamente 50% menos energia do que aqueles que têm um consumo médio.Uma proposta efetivaSua tecnologia inverter vai contribuir a obter um funcionamento mais acelerado no aumento da temperatura. Além disso, esse mecanismo ajudará a manter a temperatura apropriada. Ele faz tudo por você Somente coloque o peso dos alimentos e o micro-ondas programa automaticamente o tempo necessário para descongelar.Principais recursos\rDesign Premium\rLimpa Fácil\rCozimento Perfeito\rDescongelamento Ideal\rReceitas Pré-Programadas\rFunção PipocaAviso legal• Sua eficiência energética é de A.",
+      "price": 699,
+      "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_968640-MLA109670037440_042026-OO.png",
+      "externalUrl": "https://www.mercadolivre.com.br/micro-ondas-lg-30l-prata-limpa-facil-127v/p/MLB38476758?pdp_filters=item_id%3AMLB4612721345#polycard_client=search-desktop&be_origin=searchv2&overlay_label=not_apply&search_layout=grid&position=6&type=product&tracking_id=95072073-2f20-4b08-876c-ec4a946515b8&overlay_label_capability=not_apply&wid=MLB4612721345&sid=search",
+      "quantity": 1,
+      "departmentId": "dept-social",
+      "createdAt": "2026-11-29T19:36:31.929Z"
+    },
+    {
+      "id": "gift-1795980893045",
+      "title": "Smart Tv Tcl 65 Polegadas Qled 4k T6c Wifi Bluetooth Google Tv Tela Hva E Hdr10+ 65t6c",
+      "description": "A Smart TV TCL Advanced 4K QLED T6C de 65 polegadas chega com Google TV integrado, tela QLED HVA e resolução 4K Ultra HD, entregando um nível de detalhe até 4 vezes maior que o Full HD. Equipada com o processador inteligente AiPQ, a T6C simula e otimiza cada cena a partir de reconhecimento de pessoas e objetos, resultando em cores mais vivas, contraste elevado e nitidez de imagem.A tecnologia QLED Colorful Quantum Crystal utiliza uma estrutura de liga mais estável, com encapsulamento de alta precisão que co-polimeriza materiais em nanoescala. O resultado é uma paleta de cores mais vibrante, com otimização biônica que eleva a qualidade de exibição da imagem em qualquer conteúdo assistido.A tela HVA da T6C garante alto contraste e baixo reflexo, com até 3 vezes mais contraste, maior eficiência energética e ângulo de visão de 178°/178°. A TV é compatível com Dolby Vision e HDR10+, tecnologias que ajustam brilho, contraste e cor cena a cena para uma imagem mais realista, além de contar com Dolby Atmos para uma experiência sonora de cinema dentro de casa.Com sistema operacional Google TV, a TV reúne em um só lugar aplicativos como YouTube, Netflix, GloboPlay, Disney+, Prime Video, HBO Max, Star+, Apple TV, Spotify, Twitch, Deezer, TikTok e Google Play, além do Google Assistente embutido para controlar a casa conectada por comando de voz através do controle remoto. Para jogos, a T6C conta com VRR, Game Master e baixo tempo de resposta de painel, tornando a experiência mais fluida.A conectividade inclui Wi-Fi 5, Bluetooth 5.1, Googlecast integrado, 3 entradas HDMI com ALLM e porta USB, permitindo espelhamento de tela e integração fácil com outros dispositivos. Com design slim e moldura preta, a TCL Advanced 4K QLED TV T6C está disponível em 55, 65 e 75 polegadas para se adaptar ao ambiente da sua casa.Ficha TécnicaModelo: 65T6CPN: 65T6CCor: PretoAno de Lançamento: 2026Marca: TCLTela e ImagemCategoria: QLEDResolução: 3840 x 2160 (4K Ultra HD)Formato de Tela: WideScreen 16:9Tipo de Painel: HVAIluminação: LEDQLED: SimMatte: NãoFrame: NãoLocal Dimming: NãoZonas de Escurecimento: N/AÂngulo de Visão: 178°/178°HDR: HDR10+Gama de Cores: 93% DCI-P3BT2020: N/AHLG: NãoIMAX Enhanced: NãoDolby Vision: SimBrilho: 350 nits4K Upscaling: SimAjuste de Cor: Frio, Padrão, Quente e PersonalizadoModo de Imagem: Dinâmico, Padrão, Esporte, Filme e JogosSistema, Conectividade e Smart TVSistema Operacional: Google TVProcessador: AiPQ, Penta Core 1.2 GHz (5x A55), chipset TC8000Memória Interna: 16GBRAM: 1,5GBAplicativos: YouTube, YouTube Music, Netflix, GloboPlay, Google Play, Disney+, Directv GO, Prime Video, Apple TV, HBO Max, Spotify, Twitch, Deezer, Star+ e TikTokAssistente Virtual Principal: Google AssistenteReconhecimento de Voz: Sim, através do controle remotoComando de Voz à Distância: NãoInteligência Artificial: NãoGooglecast integrado: SimBluetooth: Sim, versão 5.1Wi-Fi: Wi-Fi 5Porta LAN: SimUSB: 1 porta (1x 3.0)HDMI: 3 portasEntrada para Antena/Cabo: SimSaída Áudio digital (óptica): SimALLM: SimEspelhamento de Tela: SimJogosFrequência Real: 60 HzFrequência Software: 120 HzVRR: SimDLG: SimGame Master: SimFreesync: NãoX Box Cloud Gaming: NãoTempo de Resposta do Painel: 6,5 msInput Lag: 6,5 msÁudioTecnologia: Dolby AtmosCanais: 2.0 CHPotência: 10W RMSModo Som: Dinâmico, Padrão, Esporte, Filmes, Música, Voz e JogosDesign e RecursosTipo de Acabamento: SlimPedestal: PlásticoSuporte de Parede Padrão VESA: 200 x 200 mmCor da Moldura/Pedestal: PretoTV Digital: SimGinga: SimModo Hotel: SimIdiomas: Português, Inglês ou EspanholTCL Channel: SimAdicionais: Acessibilidade para deficiente visual, closed caption/legenda, perfil infantil, relógio e sleep timerEspecificações de EnergiaTensão de Alimentação: 100-240V ~ 50/60HzConsumo Máximo: 165 WBivolt: SimConsumo Stand by: < 0,5 WCertificaçõesHomologação Anatel: 045272206714Observações Relevantes- As cores dos produtos podem sofrer alterações dependendo do seu monitor.- As imagens são meramente ilustrativas, não acompanham objetos de decoração e eletros.- Para utilizar todos os recursos e serviços do Google TV, é necessária uma conta gratuita do Google, uma conta TCL gratuita e conexão à internet banda larga.Dimensões do ProdutoDimensão do produto sem pedestal (A x L x P): 83,3 x 144,5 x 7,3 cmPeso líquido: 12,6 KgDimensão do produto com pedestal (A x L x P): 88,5 x 144,5 x 30,5 cmDimensão da embalagem (A x L x P): 99,4 x 160,4 x 14,2 cmPeso bruto: 17,0 KgConteúdo da embalagem:01 x Smart TV TCL 65",
+      "price": 3999,
+      "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_810221-MLA115949427379_082026-OO.png",
+      "externalUrl": "https://www.mercadolivre.com.br/smart-tv-tcl-65-polegadas-qled-4k-t6c-wifi-bluetooth-google-tv-tela-hva-e-hdr10-65t6c/p/MLB66104173?pdp_filters=item_id%3AMLB7640399510#polycard_client=search-desktop&be_origin=searchv2&overlay_label=not_apply&search_layout=grid&position=11&type=product&tracking_id=aac25b86-9d41-4e94-b164-789cdebc9149&overlay_label_capability=not_apply&wid=MLB7640399510&sid=search",
+      "quantity": 1,
+      "departmentId": "dept-social",
+      "createdAt": "2026-11-29T19:34:53.045Z"
+    },
+    {
+      "id": "gift-1795980808848",
+      "title": "Ar Condicionado Split Hi Wall Inverter R-32 Liv Top Agratto 24.000 BTUs Quente/Frio Monofásico",
+      "description": "Ar Condicionado Split Agratto Hi Wall Liv Top Inverter 24.000 BTU/h Quente e Frio Monofásico Branco LCST24QF-02I -  220VECONÔMICO E SUSTENTÁVEL Auxilia a economizar energia enquanto mantém o conforto por todo ambiente. DESIGN INOVADORSeu conjunto de funções garantem o bem-estar em qualquer ambiente.FUNÇÃO ECOGera um melhor custo-beneficio, permitindo fazer ajustes precisos de temperatura.SERPENTINATubos 100% em cobre.PAINEL DE LEDIluminação suave.Gás R32Gás ecologico.UNIDADE CONDENSADORA TOP DISCHARGECom grade superior desenvolvida para maior Ventilação. Maior dissipação de calor.FICHA TÉCNICAMarca: AgrattoCor: BrancoModelo: LCST24QF-02ICapacidade (BTU/h):24.000 BTUsVoltagem:220 VoltsClassificação Energética:ACiclo: Quente/FrioIdeal para ambiente de até:32 m²Consumo kwh/ano: 1056,0Tecnologia Inverter:SimControle Remoto:SimGás Refrigerante: R-32Fase:MonofásicoSerpentina:CobreDIMENSÕES E PESO DO PRODUTOEvaporadoraDimensões Embalagem(AxLxP): NADimensões Produto(AxLxP): 21,8x98,5x31,5cmCondensadoraDimensões Embalagem(AxLxP - cm): NADimensões Produto(AxLxP - cm): 67,5x48x56cmPeso Bruto(Kg):39,625Peso Líquido(Kg):38,25",
+      "price": 4000,
+      "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_888927-MLA99924432881_112025-OO.png",
+      "externalUrl": "https://www.mercadolivre.com.br/ar-condicionado-split-hi-wall-inverter-r-32-liv-top-agratto-24000-btus-quentefrio-monofasico/p/MLB34032748?pdp_filters=item_id%3AMLB4850294172#polycard_client=search-desktop&be_origin=searchv2&overlay_label=not_apply&search_layout=grid&position=4&type=product&tracking_id=9c28355e-ce04-491a-a104-d2ae53ab1cd1&overlay_label_capability=not_apply&wid=MLB4850294172&sid=search",
+      "quantity": 1,
+      "departmentId": "dept-social",
+      "createdAt": "2026-11-29T19:33:28.848Z"
+    },
+    {
+      "id": "gift-1795980511969",
+      "title": "Controle Ptz Vedo Com Tela 3 Polegadas E Joystick Preciso",
+      "description": "PTZ Remote Control Professional VEDO Ideal for Live Broadcasts Churches Events and ConferencesVEDO PTZ Control é a solução ideal para profissionais buscando precisão e versatilidade na gestão de câmaras PTZ. Equipado com joystick de quatro direções e botões personalizados, permite ajustes finos em parâmetros como foco de exposição ao equilíbrio branco e zoom assegurando uma operação suave e intuitiva.Seu display de cores de 3 polegadas incorporado mostra fluxo de vídeo em tempo real com suporte para resolução 4K a 30 fps através de protocolos NDI e RTSP. A interface moderna e personalizada de usuário mostra as funções dos botões e suporta múltiplas línguas tornando fácil operar em ambientes diferentes.Com conectividade versátil este controlador oferece porto de série RS422/485 e interface de rede RJ45 com suporte PoE eliminando a necessidade de cabos adicionais. Compatible com os protocolos VISCA VISCA sobre IP PELCO P/D ONVIF e NDI ele se integra perfeitamente com vários modelos de câmaras PTZ no mercado.Perfeito para cenários como transmissão de eventos esportivos em vivo em apresentações de estágio das igrejas e conferências acadêmicas este dispositivo aumenta a qualidade de suas produções e assegura controle centralizado e eficiente.",
+      "price": 1669.04,
+      "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_603881-MLB109248829475_032026-OO.png",
+      "externalUrl": "https://www.mercadolivre.com.br/controle-ptz-vedo-com-tela-3-polegadas-e-joystick-preciso/up/MLBU3863853704?pdp_filters=seller_id%3A1568236800#polycard_client=recommendations_vip-seller_items-above&reco_backend=ranker-retsys-same-seller&reco_model=fallback_same-seller&reco_client=vip-seller_items-above&reco_item_pos=0&reco_backend_type=low_level&reco_id=2dd5bd75-aeeb-4b79-8359-a3575b8b529e&wid=MLB4551293967&sid=recos",
+      "quantity": 1,
+      "departmentId": "dept-midia",
+      "createdAt": "2026-11-29T19:28:31.969Z"
+    },
+    {
+      "id": "gift-1795980460560",
+      "title": "Placa De Vídeo Nvidia Revenger Gtx 1660super 6gb Gddr6",
+      "description": "Placa De Vídeo Nvidia Revenger GTX 1660 6GB GDDR6 Super - Desempenho Superior Para Gamers e Criadores de ConteúdoLeve sua experiência em jogos e criação de conteúdo para o próximo nível com a Placa De Vídeo Nvidia Revenger GTX 1660 6GB GDDR6 Super. Com um desempenho gráfico incrível, essa GPU é ideal para quem busca alta performance e qualidade visual impecável.Especificações:-Modelo: Nvidia Revenger GTX 1660 Super-Memória: 6GB GDDR6-Interface de Memória: 192 bits-Velocidade de Memória: Até 14 Gbps-Clock Base: 1530 MHz-Boost Clock: Até 1785 MHz-Resolução Máxima: 7680x4320 pixels (8K)-Saídas de Vídeo: HDMI 2.0b, DisplayPort 1.4 e DVI-D-Interface: PCI Express 3.0-Compatibilidade com DirectX 12 e OpenGL 4.6Recursos Principais:-Arquitetura Turing: Aproveite a eficiência e desempenho proporcionados pela avançada arquitetura Nvidia Turing, que otimiza gráficos para os jogos e aplicativos mais exigentes.-Ray Tracing em Tempo Real: Mergulhe em uma experiência gráfica superior com reflexos realistas, sombras dinâmicas e iluminação aprimorada.-Tecnologia G-Sync: Jogue com fluidez e sem travamentos, mesmo em altas resoluções e configurações gráficas elevadas.-VR Ready: Desfrute de uma experiência de realidade virtual imersiva com compatibilidade para dispositivos VR de última geração.-Cooling Eficiente: Sistema de refrigeração robusto com ventoinha silenciosa e eficiente, garantindo desempenho estável mesmo sob alta carga.Ideal Para:-Gamers: Jogue os títulos mais recentes com gráficos em alta resolução e taxas de quadros elevadas.-Criadores de Conteúdo: Edite vídeos, renderize animações e trabalhe em projetos de design gráfico com desempenho acelerado.Garanta já a sua Placa De Vídeo Nvidia Revenger GTX 1660 6GB GDDR6 Super e tenha em mãos o poder de uma GPU moderna, eficiente e com desempenho robusto, seja para seus jogos favoritos ou para projetos profissionais!Garantia do vendedor: 3 meses",
+      "price": 1399,
+      "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_762894-MLB80026466096_102024-OO.png",
+      "externalUrl": "https://www.mercadolivre.com.br/placa-de-video-nvidia-revenger-gtx-1660super-6gb-gddr6/up/MLBU2584582899?pdp_filters=item_id%3AMLB3891268139#polycard_client=search-desktop&be_origin=searchv2&overlay_label=not_apply&search_layout=grid&position=3&type=product&tracking_id=1ba94b7e-50fc-40a8-b37e-884f2b196ae4&overlay_label_capability=not_apply&wid=MLB3891268139&sid=search",
+      "quantity": 1,
+      "departmentId": "dept-midia",
+      "createdAt": "2026-11-29T19:27:40.560Z"
+    },
+    {
+      "id": "gift-1795980385657",
+      "title": "Vedo Câmera Ptz Conferência Full Hd 10x Zoom Óptico Hdmi Sdi",
+      "description": "1 Principais Características Do ProdutoSuporta algoritmo de movimento PTZ preciso fluido e silencioso com driver de motor de passo preciso para deslocamento rápido até posição definida para gravação amplaSensor CMOS HD de 1 2 8 polegadas com 2 38 megapixels resolução Full HD 1920x1080 taxa de quadros até 30fps para imagem nítida e fluidaTecnologia de redução de ruído 3D baseada em estimativa de movimento e sensor de baixo ruído para melhor relação sinal ruído superior a 50dBLente com zoom óptico de 10x foco automático rápido e estável com ajuste automático de balanço de brancoMúltiplas saídas de vídeo incluindo HDMI SDI 3G SDI transmissão de sinal até 100 metros via cabo coaxial compatível com múltiplos formatos de vídeoPortas RS232 e RS485 com protocolo VISCA Pelco D Pelco P para controle remoto rápido via terminal pode conectar diversas câmeras em cascataSuporte a configuração de endereço via comando VISCA pela interface serial até 255 posições predefinidas salvas mesmo com equipamento desligadoControle completo via controle remoto IR ajuste de pan inclinação zoom e acesso ao menu de configuração interna da câmeraRecepção de sinal IR de terminal de videoconferência externo para envio de dados via serial ao terminal do clienteEstrutura preparada para instalação invertida da câmera com alteração de modo via menu OSD ou comando serialMenu OSD bilíngue português e chinês acessível por controle remoto2 Especificações TécnicasSistemas operacionais compatíveis Windows7 Windows10 Windows11 Linux Mac OS 10 10 e superiorTensão de entrada AC110V até AC220V convertido para DC12V 2A faixa de trabalho DC11 5V até DC12 5VFaixa de temperatura de operação 0°C até 45°C temperatura de armazenamento -10°C até 60°CConsumo máximo de energia 15W dimensões da embalagem 275mmX250mmX260mm peso bruto 2 6KG peso líquido 2 3KGAbertura do obturador entre 1 30s e 1 100000s campo de visão vertical total de 105 graus rotação horizontal 355 graus vertical entre -35° e +55°Controle de até 4 unidades de câmera com um único controle remoto IR 10 posições via IR e 255 posições via protocolo PelcoCompatibilidade total com softwares de transmissão ao vivo e videoconferência Zoom OBS Skype Facebook Live Webex Polycom Microsoft Lync Cisco BlueJeans3 Itens Inclusos Na Embalagem1 Unidade de câmera PTZ de conferência1 Controle remoto infravermelho1 Cabo USB 2 0 de 9 8 pés1 Fonte de alimentação DC12V 2A1 Suporte de fixação para parede com parafusos e buchas plásticas1 Manual de instruções original4 Modos De Instalação E Ambientes De UsoQuatro formas de montagem disponíveis instalação em mesa parede tripé ou tetoAplicável para locais de culto igrejas salas de aula transmissões educacionais conferências corporativas eventos esportivos cerimônias de casamento e transmissão ao vivo variadaGarantia de 3 anos para o equipamento com atendimento pós venda diferenciado1080p 30fps 10x Zoom Óptico Equipada Com Sensor Cmos Colorido Hd De 1 2 8 Polegada Com 2 38 Megapixels Proporção 16 9 Resolução De Saída Full Hd 1080p E Imagem De Alto Dinâmico Até 60fps Lente Com 10x Zoom Óptico Possui Campo De Visão Amplo De 55 8 Graus Grande Angular Até 3 2 Graus Telefoto Sem Distorção Conta Com Excelente Modo De Balanço De Branco E Exposição O Menu Do Controle Remoto Permite Ajustar Parâmetros De Imagem Indicada Para Igrejas E Salas De Reunião De Médio E Grande PorteMovimento Ptz Suave E Silencioso A Câmera Ptz Realiza Rotação Horizontal De 350 Graus ±175 Graus E Vertical De 90 Graus Faixa Entre -35 Graus E +55 Graus Suporta Posições Predefinidas Sendo 10 Via Controle Remoto Ir 255 Pelo Protocolo Pelco E 64 Pelo Protocolo Visca Para Sequências De Primeiro Plano Um Único Controle Remoto Comanda Até Quatro Câmeras Ptz Equipada Com Portas Rs485 E Rs232 Compatíveis Com Controle Por JoystickAlta Compatibilidade E Diversos Cenários De Uso Funciona Com Principais Softwares De Videoconferência E Transmissão Ao Vivo Como Zoom Skype Obs Facebook Live Webex Polycom Microsoft Lync Cisco E Bluejeans Suporta Sistemas Operacionais Windows 7 Windows 8 1 Windows 10 Windows 11 E Mac Os 10 10 Ou Superior Ideal Para Igrejas Locais De Culto Ensino Transmissões Educacionais Reuniões Corporativas Eventos De Esportes Eletrônicos E Demais OcasiõesVariadas Formas De Instalação E Garantia De Três Anos Possibilita Montagem Em Mesa Parede Monitor Tripé Ou Teto O Pacote Contém Uma Unidade De Câmera Ptz Um Controle Remoto Ir Um Cabo Usb 2 0 De 9 8 Pés Uma Fonte De Alimentação Dc 12v 2a Um Suporte De Fixação De Parede Com Parafusos E Um Manual De Instruções Oferecemos Atendimento Pós Venda Qualificado E Garantia De Um Ano",
+      "price": 1689.9,
+      "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_973917-MLB111538193812_062026-OO.png",
+      "externalUrl": "https://www.mercadolivre.com.br/up/MLBU4031287705?matt_tool=38524122&pdp_filters=item_id%3AMLB6884622770&ua=mvKeMQySHQWVE9ylSDh4_BQW1gPHAiCogmQsumZy-a_zFBQ#origin=share&sid=share&wid=MLB6884622770",
+      "quantity": 1,
+      "departmentId": "dept-midia",
+      "createdAt": "2026-11-29T19:26:25.658Z"
+    },
+    {
+      "id": "gift-1795975752545",
+      "title": "Notebook Lenovo E14 G2 Intel Core I5 11ger 16gb 240gb Ssd",
+      "description": "Notebook Lenovo ThinkPad E14 G2- INTEL CORE I5 1135g7 - 16GB de Memória - HD 240GB SSD - Tela 14 Polegadas HD - Wifi - HDMI - Décima geração Modelo empresarial (Maior durabilidade de seus componentes)Notebook Super Rápido, muito bonito e com alta durabilidade de seus componentes, proporcionando a melhor experiencia possível ao seu usuário.- Lenovo e14 foi desenvolvido par empresa, suporta horas de trabalho sem que haja travamentos e possui uma tela 14.1. Ótimo para serviços em Excel, Word, PowerPoint, AutoCad, CorelDRAW, SketchUp; navegação em alta velocidade e desempenho. Considerável para todas as tarefas de escritório e cotidiano.CONFIGURAÇÕES DO EQUIPAMENTO:- Modelo: Notebook Lenovo Thinkpad e14;- Processador: Intel core i5-1135G7 - 2,40 a 2.42GHZ- Sistema Operacional: Windows 11- HD: 256GB SSD Nvme- Memória RAM: 16GB, DDR4;- Tela: LED 14.1",
+      "price": 3899,
+      "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_698334-MLB111226565467_052026-OO.png",
+      "externalUrl": "https://www.mercadolivre.com.br/up/MLBU3947651812?matt_tool=38524122&pdp_filters=item_id%3AMLB6716510564&ua=-OZC-Er987jlDvB2Ioo9NFsuO26ZIZd_raK5z9nCm_gcokA#origin=share&sid=share&wid=MLB6716510564",
+      "departmentId": "dept-midia",
+      "status": "AVAILABLE",
+      "donorName": null,
+      "donorPhone": null,
+      "reservedAt": null,
+      "purchasedAt": null,
+      "createdAt": "2026-11-29T18:09:12.545Z",
+      "quantity": 1
+    },
+    {
+      "id": "gift-diaconato-1",
+      "departmentId": "dept-kids",
+      "title": "Caneta Esferografica Bic Cristal Azul Caixa 50 Unidades Exterior Transparente",
+      "description": "Caneta Esferográfica Bic Cristal Azul - Caixa com 50 UnidadesA caneta que é sinônimo de qualidade, a mais vendida e conhecida no mundo.Possui o corpo hexagonal que assegura o conforto na escrita e é transparente para visualização da tinta.Tinta de alta qualidade, que seca rapidamente evitando borrões.Produto fabricado com a quantidade adequada de matéria-prima para uso prolongado e seguro, não contém PVC.ESPECIFICAÇÕES:- Ponta média de 1 mm, largura da linha 0,4mm- Tampa e plug na cor da tinta- Tampa ventilada em conformidade com padrão ISO- Bola de Tungstênio, esfera perfeita e muito resistenteCOMPOSIÇÃO:Resinas termoplásticas, tinta à base de corantes orgânicos e solventes, borracha sintética, ponta de níquel prateado, esfera de tungstênio e componentes metálicos.EMBALAGEMContém 50 unidades na cor azulEspecificações Técnicas:FAIXA ETÁRIA INDICATIVARecomendável para maiores de 6 anosNão recomendável para crianças de até 3 anos por conter partes pequenas que podem ser engolidas ou aspiradas.",
+      "price": 39.9,
+      "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_710572-MLA92294242038_092025-OO.png",
+      "externalUrl": "https://www.mercadolivre.com.br/p/MLB34806972?matt_tool=38524122&pdp_filters=item_id%3AMLB5410301618&ua=FGHRHri-BjUf2Lx3ANfoMXMjF0HAx6HGkmIyfBTMO8Ok882G#origin=share&sid=share&wid=MLB5410301618",
+      "status": "AVAILABLE",
+      "donorName": null,
+      "donorPhone": null,
+      "reservedAt": null,
+      "purchasedAt": null,
+      "quantity": 1
+    },
+    {
+      "id": "gift-diaconato-2",
+      "departmentId": "dept-kids",
+      "title": "Kit 3 Caixas Organizadoras Transparentes 12 Litros Uninjet Multiuso com Tampa",
+      "description": "As Caixas Organizadoras com Tampa e Travas são ideias para auxiliar na organização de todos os ambientes do seu lar, quartos, banheiros, lavanderias, escritórios, deixando tudo mais bonito e harmonioso. Peças de excelente qualidade e ótimo acabamento. Possuem duas travas para evitar que se abra quando transportada.Fabricada com materiais de alta qualidade, esta caixa é resistente e durável, oferecendo anos de uso e sem problemas. Se você está procurando uma solução de armazenamento confiável e durável para manter seus pertences organizados e protegidos, a Caixa Organizadora é a escolha perfeita para você.- Resistentes - Espaçosas - Travas Laterais - Otimiza Espaço Produto atóxico e livre de BPAATENÇÃO! AS TRAVAS SÃO ENVIADAS EM CORES ALEATÓRIAS, NÃO TEM COMO ESCOLHER A COR!!!Medidas: Comprimento: 35,5 | Largura: 24,5cm | Altura: 21cm | Capacidade: 12 Litros",
+      "price": 53.9,
+      "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_952873-MLA121404882987_112026-OO.png",
+      "externalUrl": "https://www.mercadolivre.com.br/p/MLB27095362?attributes=COLOR%3AMLB27095362%2CWIDTH-HEIGHT-LENGTH%3AMLB29766315%2CUNITS_PER_PACK%3AMLB29766315&matt_tool=38524122&pdp_filters=item_id%3AMLB5453508671&ua=Sfo9BCImydBFzY6GAh7bc5mY35wFRGsH4ty65LLAaqt10hXI#origin=share&sid=share&wid=MLB5453508671",
+      "status": "AVAILABLE",
+      "donorName": null,
+      "donorPhone": null,
+      "reservedAt": null,
+      "purchasedAt": null,
+      "quantity": 1
+    },
+    {
+      "id": "gift-diaconato-3",
+      "departmentId": "dept-kids",
+      "title": "Prancheta Resistente Acrílico A4 Com Prendedor - Acrimet Cor Branco",
+      "description": "A Prancheta Acrílica Acrimet é um suporte rígido desenvolvido para o manuseio e fixação de papéis nos formatos A4 e ofício. O dispositivo possui as dimensões físicas de 340 mm x 230 mm, com massa total de 210 g. A estrutura é composta por material polimérico acrílico, apresentando acabamento com elevada resistência mecânica.O mecanismo de fixação é do tipo *wire clip*, um sistema de prendedor metálico integrado à estrutura que assegura a integridade das folhas, prevenindo deformações ou vincos durante a operação. A apresentação do produto está disponível nas variantes de coloração cristal (transparente) ou fumê. O design do objeto prioriza a estabilidade para suporte de documentos, apresentando compatibilidade com papéis de gramaturas padrão em ambientes de escrita ou leitura técnica. A unidade é entregue em formato de distribuição individual, sem elementos de fixação adicionais.",
+      "price": 20.9,
+      "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_681982-MLA93629096264_102025-OO.png",
+      "externalUrl": "https://www.mercadolivre.com.br/p/MLB58866377?matt_tool=38524122&pdp_filters=item_id%3AMLB7574913126&ua=mbouu7EVkExIrKkfJ8psg5bP9XS0Tl1ZpTBTYLdP97FT6eQ-#origin=share&sid=share&wid=MLB7574913126",
+      "status": "AVAILABLE",
+      "donorName": null,
+      "donorPhone": null,
+      "reservedAt": null,
+      "purchasedAt": null,
+      "quantity": 2
+    },
+    {
+      "id": "gift-kids-1",
+      "departmentId": "dept-kids",
+      "title": "Bíblia Sagrada NTLH | SBB | Capa dura ilustrada, Leão Azul",
+      "description": "Com um visual moderno e atual, capa dura e texto bíblico na Nova Tradução na Linguagem de Hoje essa edição é indicada especialmente para o público jovem.",
+      "price": 28.9,
+      "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_923998-MLA80735321894_112024-OO.png",
+      "externalUrl": "https://www.mercadolivre.com.br/p/MLB43964982?matt_tool=38524122&pdp_filters=item_id%3AMLB7247179328&ua=qWfdmKnNlAbtzv07p__4KPcdvjpyBUmOWM0QRScE4qL8EY_x#origin=share&sid=share&wid=MLB7247179328",
+      "status": "AVAILABLE",
+      "donorName": null,
+      "donorPhone": null,
+      "reservedAt": null,
+      "purchasedAt": null,
+      "quantity": 32
+    }
+  ]
+}

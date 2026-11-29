@@ -1,0 +1,3 @@
+{
+  "/api/gifts/cancel-reservation/route": "app/api/gifts/cancel-reservation/route.js"
+}

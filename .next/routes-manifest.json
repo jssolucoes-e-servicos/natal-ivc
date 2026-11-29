@@ -1,0 +1,166 @@
+{
+  "version": 3,
+  "pages404": true,
+  "appType": "app",
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "priority": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    }
+  ],
+  "headers": [],
+  "onMatchHeaders": [],
+  "rewrites": {
+    "beforeFiles": [],
+    "afterFiles": [],
+    "fallback": []
+  },
+  "dynamicRoutes": [
+    {
+      "page": "/api/departments/[id]",
+      "regex": "^/api/departments/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/api/departments/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/api/gifts/[id]",
+      "regex": "^/api/gifts/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/api/gifts/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/departamentos/[slug]",
+      "regex": "^/departamentos/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPslug": "nxtPslug"
+      },
+      "namedRegex": "^/departamentos/(?<nxtPslug>[^/]+?)(?:/)?$"
+    }
+  ],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/_global-error",
+      "regex": "^/_global\\-error(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_global\\-error(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/admin",
+      "regex": "^/admin(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/admin(?:/)?$"
+    },
+    {
+      "page": "/api/auth/send-otp",
+      "regex": "^/api/auth/send\\-otp(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/auth/send\\-otp(?:/)?$"
+    },
+    {
+      "page": "/api/auth/verify-otp",
+      "regex": "^/api/auth/verify\\-otp(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/auth/verify\\-otp(?:/)?$"
+    },
+    {
+      "page": "/api/departments",
+      "regex": "^/api/departments(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/departments(?:/)?$"
+    },
+    {
+      "page": "/api/gifts",
+      "regex": "^/api/gifts(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/gifts(?:/)?$"
+    },
+    {
+      "page": "/api/gifts/cancel-reservation",
+      "regex": "^/api/gifts/cancel\\-reservation(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/gifts/cancel\\-reservation(?:/)?$"
+    },
+    {
+      "page": "/api/gifts/confirm-purchase",
+      "regex": "^/api/gifts/confirm\\-purchase(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/gifts/confirm\\-purchase(?:/)?$"
+    },
+    {
+      "page": "/api/gifts/my-gifts",
+      "regex": "^/api/gifts/my\\-gifts(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/gifts/my\\-gifts(?:/)?$"
+    },
+    {
+      "page": "/api/gifts/reserve",
+      "regex": "^/api/gifts/reserve(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/gifts/reserve(?:/)?$"
+    },
+    {
+      "page": "/api/gifts/update-keyword",
+      "regex": "^/api/gifts/update\\-keyword(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/gifts/update\\-keyword(?:/)?$"
+    },
+    {
+      "page": "/api/scrape-link",
+      "regex": "^/api/scrape\\-link(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/scrape\\-link(?:/)?$"
+    },
+    {
+      "page": "/departamentos",
+      "regex": "^/departamentos(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/departamentos(?:/)?$"
+    },
+    {
+      "page": "/meus-presentes",
+      "regex": "^/meus\\-presentes(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/meus\\-presentes(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "rsc",
+    "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "prefetchHeader": "next-router-prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSegmentHeader": "next-router-segment-prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments",
+    "clientParamParsing": false,
+    "dynamicRSCPrerender": false
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  }
+}

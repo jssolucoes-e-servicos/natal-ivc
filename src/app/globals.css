@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --christmas-red: #b91c1c;
+    --christmas-red-dark: #7f1d1d;
+    --christmas-gold: #f59e0b;
+    --christmas-gold-light: #fef3c7;
+    --christmas-gold-dark: #b45309;
+    --christmas-green: #15803d;
+    --christmas-green-dark: #14532d;
+    --christmas-pine: #052e16;
+  }
+
+  body {
+    background-color: #052014;
+    color: #f8fafc;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    overflow-x: hidden;
+  }
+}
+
+/* Efeito de brilho dourado */
+.gold-glow {
+  box-shadow: 0 0 25px rgba(245, 158, 11, 0.35);
+}
+
+.gold-border {
+  border: 1px solid rgba(245, 158, 11, 0.45);
+}
+
+/* Efeito de luzes de natal piscando suavemente no topo */
+@keyframes twinkle {
+  0%, 100% { opacity: 0.3; transform: scale(0.9); }
+  50% { opacity: 1; transform: scale(1.15); filter: drop-shadow(0 0 6px currentColor); }
+}
+
+.christmas-light-red {
+  color: #ef4444;
+  animation: twinkle 2.2s infinite ease-in-out;
+}
+
+.christmas-light-gold {
+  color: #fbbf24;
+  animation: twinkle 1.8s infinite ease-in-out 0.4s;
+}
+
+.christmas-light-green {
+  color: #22c55e;
+  animation: twinkle 2.6s infinite ease-in-out 0.8s;
+}
+
+/* Partículas de neve suaves */
+.snow-bg {
+  background-image: 
+    radial-gradient(circle at 10% 20%, rgba(255, 255, 255, 0.12) 1.5px, transparent 2px),
+    radial-gradient(circle at 40% 70%, rgba(255, 255, 255, 0.15) 2px, transparent 2.5px),
+    radial-gradient(circle at 75% 30%, rgba(255, 255, 255, 0.1) 1.5px, transparent 2px),
+    radial-gradient(circle at 90% 85%, rgba(255, 255, 255, 0.13) 2px, transparent 2.5px),
+    radial-gradient(circle at 25% 90%, rgba(255, 255, 255, 0.12) 1.5px, transparent 2px),
+    radial-gradient(circle at 60% 15%, rgba(255, 255, 255, 0.15) 2px, transparent 2.5px);
+  background-size: 350px 350px;
+}

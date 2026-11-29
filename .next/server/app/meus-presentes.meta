@@ -1,0 +1,35 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/meus-presentes/layout,_N_T_/meus-presentes/page,_N_T_/meus-presentes"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/meus-presentes/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 0,
+    "slots": {
+      "children": {
+        "hints": 64,
+        "slots": {
+          "children": {
+            "hints": 160,
+            "slots": null
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/06dabb70e839a8e551096d00b611f251f64a04ad8b215ef039ba19474ab52ec6/$/meus-presentes",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/meus-presentes/page"
+    },
+    "isFallback": false
+  }
+}
