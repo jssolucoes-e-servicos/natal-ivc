@@ -34,6 +34,11 @@ export default function MeusPresentesPage() {
   const [userName, setUserName] = useState('')
   const [isAuthenticated, setIsAuthenticated] = useState(false)
 
+  // Modal / Edição de Minha Conta (Nome do irmão)
+  const [isEditingProfile, setIsEditingProfile] = useState(false)
+  const [newNameInput, setNewNameInput] = useState('')
+  const [isSavingProfile, setIsSavingProfile] = useState(false)
+
   // Fluxo de envio do OTP
   const [step, setStep] = useState<'phone' | 'otp'>('phone')
   const [isLoadingOtp, setIsLoadingOtp] = useState(false)
@@ -84,12 +89,69 @@ export default function MeusPresentesPage() {
         setPhone(savedPhone)
         if (savedName) setUserName(savedName)
         setIsAuthenticated(true)
+        loadUserProfile(savedPhone)
         loadMyReservations(savedPhone)
       }
     } catch {
       // Ignora erro de storage
     }
   }, [])
+
+  // Carrega perfil atualizado do doador do servidor
+  const loadUserProfile = async (userPhone: string) => {
+    try {
+      const res = await fetch(`/api/user/profile?phone=${encodeURIComponent(userPhone)}`)
+      if (res.ok) {
+        const data = await res.json()
+        if (data.name && data.name !== 'Irmão(ã) em Cristo' && data.name !== 'Membro da Igreja') {
+          setUserName(data.name)
+          try {
+            localStorage.setItem('igreja_natal_user_name', data.name)
+          } catch {}
+        }
+      }
+    } catch (err) {
+      console.error('Erro ao sincronizar perfil:', err)
+    }
+  }
+
+  // Atualizar nome na Minha Conta
+  const handleSaveProfile = async (e: React.FormEvent) => {
+    e.preventDefault()
+    if (!newNameInput.trim()) return
+
+    setIsSavingProfile(true)
+    try {
+      const res = await fetch('/api/user/profile', {
+        method: 'PUT',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          phone,
+          name: newNameInput.trim(),
+        }),
+      })
+
+      const data = await res.json()
+      if (res.ok) {
+        setUserName(newNameInput.trim())
+        try {
+          localStorage.setItem('igreja_natal_user_name', newNameInput.trim())
+        } catch {}
+        setIsEditingProfile(false)
+        setActionMessage('Seu nome foi atualizado com sucesso!')
+        setTimeout(() => setActionMessage(''), 4000)
+        // Recarrega as reservas para refletir o novo nome
+        loadMyReservations(phone)
+      } else {
+        alert(data.error || 'Erro ao atualizar nome.')
+      }
+    } catch (err) {
+      console.error(err)
+      alert('Erro de conexão ao salvar nome.')
+    } finally {
+      setIsSavingProfile(false)
+    }
+  }
 
   // Carrega reservas deste telefone
   const loadMyReservations = async (userPhone: string) => {
@@ -463,16 +525,31 @@ export default function MeusPresentesPage() {
       {/* Cabeçalho do Usuário */}
       <div className="p-6 rounded-3xl bg-emerald-950/70 border border-amber-500/30 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
         <div className="flex items-center gap-4">
-          <div className="w-14 h-14 rounded-2xl bg-gradient-to-tr from-red-600 to-amber-500 flex items-center justify-center text-white shadow-lg">
+          <div className="w-14 h-14 rounded-2xl bg-gradient-to-tr from-red-600 to-amber-500 flex items-center justify-center text-white shadow-lg flex-shrink-0">
             <Heart className="w-7 h-7 fill-white" />
           </div>
           <div>
-            <span className="text-xs text-amber-400 font-semibold uppercase tracking-wider">
-              Área do Doador
-            </span>
-            <h1 className="text-2xl font-bold text-white">
-              {userName || 'Irmão(ã) em Cristo'}
-            </h1>
+            <div className="flex items-center gap-2">
+              <span className="text-xs text-amber-400 font-semibold uppercase tracking-wider">
+                Área do Doador
+              </span>
+              <button
+                onClick={() => {
+                  setNewNameInput(userName || '')
+                  setIsEditingProfile(true)
+                }}
+                className="text-xs text-amber-300 hover:text-amber-200 inline-flex items-center gap-1 underline underline-offset-2 ml-1"
+                title="Atualizar seu nome"
+              >
+                <Edit2 className="w-3 h-3" />
+                <span>Minha Conta</span>
+              </button>
+            </div>
+            <div className="flex items-center gap-2">
+              <h1 className="text-2xl font-bold text-white">
+                {userName || 'Irmão(ã) em Cristo'}
+              </h1>
+            </div>
             <span className="text-xs text-emerald-300/80 font-mono">
               WhatsApp: {formatPhone(phone)}
             </span>
@@ -480,6 +557,16 @@ export default function MeusPresentesPage() {
         </div>
 
         <div className="flex items-center gap-2">
+          <button
+            onClick={() => {
+              setNewNameInput(userName || '')
+              setIsEditingProfile(true)
+            }}
+            className="flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold bg-emerald-900/60 border border-emerald-700 text-amber-300 hover:text-white"
+          >
+            <Edit2 className="w-3.5 h-3.5" />
+            <span>Editar Meu Nome</span>
+          </button>
           <button
             onClick={() => loadMyReservations(phone)}
             disabled={isLoadingReservations}
@@ -801,6 +888,67 @@ export default function MeusPresentesPage() {
                   className="w-2/3 py-2.5 rounded-xl text-sm font-bold text-slate-950 bg-amber-400 hover:bg-amber-300 transition-colors shadow-md"
                 >
                   {isSavingKeyword ? 'Salvando...' : 'Salvar Palavra-chave'}
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      )}
+
+      {/* Modal: Minha Conta (Atualizar Nome) */}
+      {isEditingProfile && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-sm animate-in fade-in">
+          <div className="relative w-full max-w-md rounded-3xl bg-gradient-to-b from-emerald-950 to-[#041a10] border border-amber-400/40 p-6 shadow-2xl flex flex-col gap-4">
+            <button
+              onClick={() => setIsEditingProfile(false)}
+              className="absolute top-4 right-4 text-emerald-400 hover:text-white"
+            >
+              <X className="w-5 h-5" />
+            </button>
+
+            <div className="flex items-center gap-3">
+              <div className="w-12 h-12 rounded-xl bg-amber-500/20 flex items-center justify-center text-amber-300 border border-amber-400/30">
+                <Edit2 className="w-6 h-6" />
+              </div>
+              <div>
+                <h3 className="text-lg font-bold text-white">Minha Conta</h3>
+                <span className="text-xs text-emerald-300">Atualize seu nome de cadastro</span>
+              </div>
+            </div>
+
+            <form onSubmit={handleSaveProfile} className="flex flex-col gap-4 pt-1">
+              <div>
+                <label className="text-xs font-semibold text-amber-300 block mb-1">
+                  Seu Nome Completo:
+                </label>
+                <input
+                  type="text"
+                  required
+                  placeholder="Ex: João da Silva"
+                  value={newNameInput}
+                  onChange={(e) => setNewNameInput(e.target.value)}
+                  className="w-full px-3.5 py-2.5 rounded-xl bg-emerald-950 border border-emerald-700 text-white text-sm focus:outline-none focus:border-amber-400"
+                />
+                <span className="text-[11px] text-emerald-300/80 mt-1 block">
+                  Telefone cadastrado: <strong>{formatPhone(phone)}</strong>
+                </span>
+              </div>
+
+              <div className="flex items-center gap-3">
+                <button
+                  type="button"
+                  onClick={() => setIsEditingProfile(false)}
+                  disabled={isSavingProfile}
+                  className="w-1/3 py-2.5 rounded-xl text-xs font-semibold text-emerald-200 bg-emerald-950 border border-emerald-800"
+                >
+                  Cancelar
+                </button>
+                <button
+                  type="submit"
+                  disabled={isSavingProfile || !newNameInput.trim()}
+                  className="w-2/3 py-2.5 rounded-xl text-sm font-bold text-slate-950 bg-amber-400 hover:bg-amber-300 transition-colors shadow-md disabled:opacity-50"
+                >
+                  {isSavingProfile ? 'Salvando...' : 'Salvar Nome'}
                 </button>
               </div>
             </form>

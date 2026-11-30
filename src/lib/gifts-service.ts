@@ -263,17 +263,33 @@ export async function getGifts(departmentId?: string, includeReserved = false): 
 }
 
 /**
- * Retorna as reservas associadas ao telefone do doador ("Meus Presentes")
+ * Retorna as reservas associadas ao telefone ou usuário do doador ("Meus Presentes")
  */
 export async function getUserReservations(phone: string): Promise<ReservationItem[]> {
   const cleanPhone = phone.replace(/\D/g, '')
 
   try {
+    // 1. Procura o usuário cadastrado pelo telefone
+    const user = await prisma.user.findFirst({
+      where: {
+        phone: cleanPhone,
+      },
+    })
+
+    // Monta os filtros possíveis para cobrir tanto userId quanto telefone formatado ou puro
+    const orConditions: Array<Record<string, unknown>> = [
+      { donorPhone: phone },
+      { donorPhone: cleanPhone },
+      { donorPhone: { contains: cleanPhone } },
+    ]
+
+    if (user?.id) {
+      orConditions.push({ userId: user.id })
+    }
+
     const fromDb = await prisma.reservation.findMany({
       where: {
-        donorPhone: {
-          contains: cleanPhone,
-        },
+        OR: orConditions,
       },
       include: {
         gift: {
@@ -297,15 +313,18 @@ export async function getUserReservations(phone: string): Promise<ReservationIte
         gift: r.gift ? formatGiftWithQuantities(r.gift) : undefined,
       }))
     }
-  } catch {
-    // Fallback local
+  } catch (err) {
+    console.error('Erro ao buscar reservas no banco:', err)
   }
 
   const local = readLocalData()
   const localReservations = local.reservations || []
 
   return localReservations
-    .filter((r) => r.donorPhone.replace(/\D/g, '').includes(cleanPhone))
+    .filter((r) => {
+      const rPhone = (r.donorPhone || '').replace(/\D/g, '')
+      return rPhone === cleanPhone || rPhone.includes(cleanPhone) || cleanPhone.includes(rPhone)
+    })
     .map((r) => {
       const g = local.gifts.find((item) => item.id === r.giftId)
       const dept = g ? local.departments.find((d) => d.id === g.departmentId) : undefined
@@ -353,15 +372,15 @@ export async function reserveGift(
       // Procura ou cria usuário
       const user = await prisma.user.upsert({
         where: { phone: cleanPhone },
-        update: { name: donorName },
-        create: { phone: cleanPhone, name: donorName },
+        update: { name: donorName.trim() },
+        create: { phone: cleanPhone, name: donorName.trim() },
       })
 
       const newReservation = await prisma.reservation.create({
         data: {
           giftId,
-          donorName,
-          donorPhone,
+          donorName: donorName.trim(),
+          donorPhone: cleanPhone,
           quantity: reqQty,
           status: 'RESERVED',
           userId: user.id,

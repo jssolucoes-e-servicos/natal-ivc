@@ -1,13 +1,13 @@
 import Link from 'next/link'
-import { 
-  Gift, 
-  Sparkles, 
-  Heart, 
-  ArrowRight, 
-  CheckCircle2, 
-  Users, 
-  ShoppingBag, 
-  Calendar 
+import {
+  Gift,
+  Sparkles,
+  Heart,
+  ArrowRight,
+  CheckCircle2,
+  Users,
+  ShoppingBag,
+  Calendar
 } from 'lucide-react'
 import { getDepartments, getGifts } from '@/lib/gifts-service'
 
@@ -48,16 +48,16 @@ export default async function HomePage() {
 
           {/* Título Principal */}
           <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-white mb-6 leading-tight">
-            Árvore de Gratidão: <br />
+            Natal da Gratidão: <br />
             <span className="bg-gradient-to-r from-amber-200 via-amber-400 to-amber-100 bg-clip-text text-transparent drop-shadow-sm">
-              Presenteie Nossos Ministérios
+              Presenteie a Igreja Viva em Células
             </span>
           </h1>
 
           {/* Subtítulo caloroso e explicativo */}
           <p className="text-base sm:text-lg md:text-xl text-emerald-100/90 max-w-2xl mx-auto mb-10 leading-relaxed font-normal">
-            O Natal é tempo de celebrar o maior presente que a humanidade já recebeu: <strong>Jesus</strong>! 
-            Neste fim de ano, convidamos você e sua família a abençoarem os departamentos da nossa igreja através de presentes 
+            O Natal é tempo de celebrar o maior presente que a humanidade já recebeu: <strong>Jesus</strong>!
+            Neste fim de ano, convidamos você e sua família a abençoarem os departamentos da nossa igreja através de presentes
             que equiparão cada ministério para o próximo ano.
           </p>
 
@@ -96,6 +96,7 @@ export default async function HomePage() {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {/* Passo 1 */}
+
             <div className="flex flex-col items-center text-center p-6 rounded-2xl bg-emerald-900/30 border border-amber-500/20 relative group hover:border-amber-400/50 transition-all">
               <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-amber-500 to-amber-700 flex items-center justify-center text-slate-950 font-black text-xl mb-4 shadow-md shadow-amber-950/40">
                 1
@@ -104,7 +105,7 @@ export default async function HomePage() {
                 Escolha o Departamento
               </h4>
               <p className="text-sm text-emerald-100/80 leading-relaxed">
-                Navegue pelas áreas da nossa igreja (Viva Kids, Louvor, Jovens, Mídia, Ação Social) e veja a lista de necessidades preparadas pelos líderes.
+                Navegue pelas áreas da nossa igreja e veja a lista de necessidades preparadas pelos líderes.
               </p>
             </div>
 
@@ -181,7 +182,7 @@ export default async function HomePage() {
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-emerald-950 via-emerald-950/40 to-transparent" />
-                  
+
                   {/* Badge com quantidade de presentes disponíveis */}
                   <div className="absolute top-3 right-3">
                     <span className="px-2.5 py-1 rounded-full bg-red-800/90 text-amber-200 text-xs font-bold backdrop-blur-md border border-amber-400/40 shadow-md">

@@ -101,17 +101,40 @@ export async function POST(req: NextRequest) {
     let user: { id: string; name: string; phone: string }
 
     try {
-      const dbUser = await prisma.user.upsert({
+      // 1. Procura se o usuário já existe para não sobrepor o nome cadastrado
+      let existingUser = await prisma.user.findFirst({
         where: { phone: cleanDigits },
-        update: {
-          name: name ? name.trim() : undefined,
+      })
+
+      if (!existingUser) {
+        existingUser = await prisma.user.create({
+          data: {
+            phone: cleanDigits,
+            name: name && name.trim() ? name.trim() : 'Irmão(ã) em Cristo',
+          },
+        })
+      } else if (name && name.trim() && (existingUser.name === 'Irmão(ã) em Cristo' || existingUser.name === 'Membro da Igreja')) {
+        existingUser = await prisma.user.update({
+          where: { id: existingUser.id },
+          data: { name: name.trim() },
+        })
+      }
+
+      // Se houver reservas com esse telefone sem userId vinculado, vincula agora
+      await prisma.reservation.updateMany({
+        where: {
+          userId: null,
+          OR: [
+            { donorPhone: cleanDigits },
+            { donorPhone: phone },
+          ],
         },
-        create: {
-          phone: cleanDigits,
-          name: name ? name.trim() : 'Membro da Igreja',
+        data: {
+          userId: existingUser.id,
         },
       })
-      user = { id: dbUser.id, name: dbUser.name, phone: dbUser.phone }
+
+      user = { id: existingUser.id, name: existingUser.name, phone: existingUser.phone }
     } catch {
       user = getOrCreateLocalUser(cleanDigits, name)
     }

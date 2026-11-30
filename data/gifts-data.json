@@ -45,17 +45,6 @@
   ],
   "gifts": [
     {
-      "id": "gift-1795981147528",
-      "title": "Pc Gamer Completo  I7 3.4ghz 16gb Ssd 480gb 500w Monitor 19",
-      "description": "FINALMENTE, SEU PRIMEIRO SETUP COMPLETOQuer montar seu espaço para estudar, trabalhar e se divertir sem precisar procurar computador, monitor e periféricos separadamente?Este PC completo reúne Intel Core i7, 16GB de RAM, SSD 480GB, monitor 19",
-      "price": 1905,
-      "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_987505-MLB104305095498_012026-OO.png",
-      "externalUrl": "https://www.mercadolivre.com.br/pc-gamer-completo-i7-34ghz-16gb-ssd-480gb-500w-monitor-19/up/MLBU1986838950?pdp_filters=item_id%3AMLB4111977276#polycard_client=search-desktop&be_origin=searchv2&overlay_label=not_apply&search_layout=grid&position=22&type=product&tracking_id=f97a9748-c817-44e9-845c-3c9cd3768d0a&overlay_label_capability=not_apply&wid=MLB4111977276&sid=search",
-      "quantity": 1,
-      "departmentId": "dept-social",
-      "createdAt": "2026-11-29T19:39:07.528Z"
-    },
-    {
       "id": "gift-1795981038198",
       "title": "Impressora multifuncional Epson Ecotank L3250",
       "description": "PRODUTO:   Nome: Impressora multifuncional Epson Ecotank L3250  Marca: Epson   DESCRIÇÃO:   Esta impressora multifuncional da linha Ecotank da Epson é ideal para uso doméstico ou para estudantes e profissionais que precisam imprimir a um custo menor. Com esta impressora compacta 3 em 1, você pode imprimir em cores, fotocopiar e digitalizar documentos ou imagens. A bandeja de entrada traseira tem capacidade para 100 folhas e suporta os formatos de papel mais comuns, como A4, carta e carta. A base do scanner suporta um tamanho máximo de folha A4/letra. Você pode integrar esta impressora à rede Wi-Fi local, conectar-se via USB de alta velocidade ou de um dispositivo móvel usando o Wi-Fi Direct e o aplicativo Epson Smart Panel. Os equipamentos Epson são projetados a partir de uma perspectiva sustentável, buscando baixo consumo de energia, maior durabilidade e minimização do desperdício.   CARACTERÍSTICAS PRINCIPAIS:   -Impressora de impacto de formato estreito.  -Tipo de impressão: Dot Matrix  -Sistema de alimentação de papel: fricção (frontal, traseiro), trator de pressão (frontal, traseiro), trator de reboque (frontal, inferior, traseiro), trator de arrastar e empurrar (frontal, traseiro), alimentador de folhas cortadas (opcional), suporte de rolo de papel (opcional)  -Tamanho do papel: largura: uma página 9.906 cm - 25.654 cm (3,9",
@@ -63,7 +52,7 @@
       "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_933227-MLA118159600116_102026-OO.png",
       "externalUrl": "https://www.mercadolivre.com.br/impressora-multifuncional-epson-ecotank-l3250/p/MLB45880631?pdp_filters=item_id%3AMLB5252642722#polycard_client=search-desktop&be_origin=searchv2&overlay_label=not_apply&search_layout=grid&position=5&type=product&tracking_id=640066db-c595-45e2-a47d-310eff1ca864&overlay_label_capability=not_apply&wid=MLB5252642722&sid=search",
       "quantity": 1,
-      "departmentId": "dept-social",
+      "departmentId": "6b0c6994efcc57cc230d376f",
       "createdAt": "2026-11-29T19:37:18.198Z"
     },
     {
@@ -74,7 +63,7 @@
       "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_968640-MLA109670037440_042026-OO.png",
       "externalUrl": "https://www.mercadolivre.com.br/micro-ondas-lg-30l-prata-limpa-facil-127v/p/MLB38476758?pdp_filters=item_id%3AMLB4612721345#polycard_client=search-desktop&be_origin=searchv2&overlay_label=not_apply&search_layout=grid&position=6&type=product&tracking_id=95072073-2f20-4b08-876c-ec4a946515b8&overlay_label_capability=not_apply&wid=MLB4612721345&sid=search",
       "quantity": 1,
-      "departmentId": "dept-social",
+      "departmentId": "6b0c6994efcc57cc230d376f",
       "createdAt": "2026-11-29T19:36:31.929Z"
     },
     {
@@ -85,7 +74,7 @@
       "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_810221-MLA115949427379_082026-OO.png",
       "externalUrl": "https://www.mercadolivre.com.br/smart-tv-tcl-65-polegadas-qled-4k-t6c-wifi-bluetooth-google-tv-tela-hva-e-hdr10-65t6c/p/MLB66104173?pdp_filters=item_id%3AMLB7640399510#polycard_client=search-desktop&be_origin=searchv2&overlay_label=not_apply&search_layout=grid&position=11&type=product&tracking_id=aac25b86-9d41-4e94-b164-789cdebc9149&overlay_label_capability=not_apply&wid=MLB7640399510&sid=search",
       "quantity": 1,
-      "departmentId": "dept-social",
+      "departmentId": "6b0c6994efcc57cc230d376f",
       "createdAt": "2026-11-29T19:34:53.045Z"
     },
     {
@@ -96,7 +85,7 @@
       "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_888927-MLA99924432881_112025-OO.png",
       "externalUrl": "https://www.mercadolivre.com.br/ar-condicionado-split-hi-wall-inverter-r-32-liv-top-agratto-24000-btus-quentefrio-monofasico/p/MLB34032748?pdp_filters=item_id%3AMLB4850294172#polycard_client=search-desktop&be_origin=searchv2&overlay_label=not_apply&search_layout=grid&position=4&type=product&tracking_id=9c28355e-ce04-491a-a104-d2ae53ab1cd1&overlay_label_capability=not_apply&wid=MLB4850294172&sid=search",
       "quantity": 1,
-      "departmentId": "dept-social",
+      "departmentId": "6b0c6994efcc57cc230d376f",
       "createdAt": "2026-11-29T19:33:28.848Z"
     },
     {
@@ -107,7 +96,7 @@
       "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_603881-MLB109248829475_032026-OO.png",
       "externalUrl": "https://www.mercadolivre.com.br/controle-ptz-vedo-com-tela-3-polegadas-e-joystick-preciso/up/MLBU3863853704?pdp_filters=seller_id%3A1568236800#polycard_client=recommendations_vip-seller_items-above&reco_backend=ranker-retsys-same-seller&reco_model=fallback_same-seller&reco_client=vip-seller_items-above&reco_item_pos=0&reco_backend_type=low_level&reco_id=2dd5bd75-aeeb-4b79-8359-a3575b8b529e&wid=MLB4551293967&sid=recos",
       "quantity": 1,
-      "departmentId": "dept-midia",
+      "departmentId": "6b0c6993efcc57cc230d376d",
       "createdAt": "2026-11-29T19:28:31.969Z"
     },
     {
@@ -118,7 +107,7 @@
       "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_762894-MLB80026466096_102024-OO.png",
       "externalUrl": "https://www.mercadolivre.com.br/placa-de-video-nvidia-revenger-gtx-1660super-6gb-gddr6/up/MLBU2584582899?pdp_filters=item_id%3AMLB3891268139#polycard_client=search-desktop&be_origin=searchv2&overlay_label=not_apply&search_layout=grid&position=3&type=product&tracking_id=1ba94b7e-50fc-40a8-b37e-884f2b196ae4&overlay_label_capability=not_apply&wid=MLB3891268139&sid=search",
       "quantity": 1,
-      "departmentId": "dept-midia",
+      "departmentId": "6b0c6993efcc57cc230d376d",
       "createdAt": "2026-11-29T19:27:40.560Z"
     },
     {
@@ -129,7 +118,7 @@
       "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_973917-MLB111538193812_062026-OO.png",
       "externalUrl": "https://www.mercadolivre.com.br/up/MLBU4031287705?matt_tool=38524122&pdp_filters=item_id%3AMLB6884622770&ua=mvKeMQySHQWVE9ylSDh4_BQW1gPHAiCogmQsumZy-a_zFBQ#origin=share&sid=share&wid=MLB6884622770",
       "quantity": 1,
-      "departmentId": "dept-midia",
+      "departmentId": "6b0c6993efcc57cc230d376d",
       "createdAt": "2026-11-29T19:26:25.658Z"
     },
     {
@@ -139,7 +128,7 @@
       "price": 3899,
       "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_698334-MLB111226565467_052026-OO.png",
       "externalUrl": "https://www.mercadolivre.com.br/up/MLBU3947651812?matt_tool=38524122&pdp_filters=item_id%3AMLB6716510564&ua=-OZC-Er987jlDvB2Ioo9NFsuO26ZIZd_raK5z9nCm_gcokA#origin=share&sid=share&wid=MLB6716510564",
-      "departmentId": "dept-midia",
+      "departmentId": "6b0c6993efcc57cc230d376d",
       "status": "AVAILABLE",
       "donorName": null,
       "donorPhone": null,
@@ -150,7 +139,7 @@
     },
     {
       "id": "gift-diaconato-1",
-      "departmentId": "dept-kids",
+      "departmentId": "6b0c6993efcc57cc230d376e",
       "title": "Caneta Esferografica Bic Cristal Azul Caixa 50 Unidades Exterior Transparente",
       "description": "Caneta Esferográfica Bic Cristal Azul - Caixa com 50 UnidadesA caneta que é sinônimo de qualidade, a mais vendida e conhecida no mundo.Possui o corpo hexagonal que assegura o conforto na escrita e é transparente para visualização da tinta.Tinta de alta qualidade, que seca rapidamente evitando borrões.Produto fabricado com a quantidade adequada de matéria-prima para uso prolongado e seguro, não contém PVC.ESPECIFICAÇÕES:- Ponta média de 1 mm, largura da linha 0,4mm- Tampa e plug na cor da tinta- Tampa ventilada em conformidade com padrão ISO- Bola de Tungstênio, esfera perfeita e muito resistenteCOMPOSIÇÃO:Resinas termoplásticas, tinta à base de corantes orgânicos e solventes, borracha sintética, ponta de níquel prateado, esfera de tungstênio e componentes metálicos.EMBALAGEMContém 50 unidades na cor azulEspecificações Técnicas:FAIXA ETÁRIA INDICATIVARecomendável para maiores de 6 anosNão recomendável para crianças de até 3 anos por conter partes pequenas que podem ser engolidas ou aspiradas.",
       "price": 39.9,
@@ -165,7 +154,7 @@
     },
     {
       "id": "gift-diaconato-2",
-      "departmentId": "dept-kids",
+      "departmentId": "6b0c6993efcc57cc230d376e",
       "title": "Kit 3 Caixas Organizadoras Transparentes 12 Litros Uninjet Multiuso com Tampa",
       "description": "As Caixas Organizadoras com Tampa e Travas são ideias para auxiliar na organização de todos os ambientes do seu lar, quartos, banheiros, lavanderias, escritórios, deixando tudo mais bonito e harmonioso. Peças de excelente qualidade e ótimo acabamento. Possuem duas travas para evitar que se abra quando transportada.Fabricada com materiais de alta qualidade, esta caixa é resistente e durável, oferecendo anos de uso e sem problemas. Se você está procurando uma solução de armazenamento confiável e durável para manter seus pertences organizados e protegidos, a Caixa Organizadora é a escolha perfeita para você.- Resistentes - Espaçosas - Travas Laterais - Otimiza Espaço Produto atóxico e livre de BPAATENÇÃO! AS TRAVAS SÃO ENVIADAS EM CORES ALEATÓRIAS, NÃO TEM COMO ESCOLHER A COR!!!Medidas: Comprimento: 35,5 | Largura: 24,5cm | Altura: 21cm | Capacidade: 12 Litros",
       "price": 53.9,
@@ -180,7 +169,7 @@
     },
     {
       "id": "gift-diaconato-3",
-      "departmentId": "dept-kids",
+      "departmentId": "6b0c6993efcc57cc230d376e",
       "title": "Prancheta Resistente Acrílico A4 Com Prendedor - Acrimet Cor Branco",
       "description": "A Prancheta Acrílica Acrimet é um suporte rígido desenvolvido para o manuseio e fixação de papéis nos formatos A4 e ofício. O dispositivo possui as dimensões físicas de 340 mm x 230 mm, com massa total de 210 g. A estrutura é composta por material polimérico acrílico, apresentando acabamento com elevada resistência mecânica.O mecanismo de fixação é do tipo *wire clip*, um sistema de prendedor metálico integrado à estrutura que assegura a integridade das folhas, prevenindo deformações ou vincos durante a operação. A apresentação do produto está disponível nas variantes de coloração cristal (transparente) ou fumê. O design do objeto prioriza a estabilidade para suporte de documentos, apresentando compatibilidade com papéis de gramaturas padrão em ambientes de escrita ou leitura técnica. A unidade é entregue em formato de distribuição individual, sem elementos de fixação adicionais.",
       "price": 20.9,
@@ -195,7 +184,7 @@
     },
     {
       "id": "gift-kids-1",
-      "departmentId": "dept-kids",
+      "departmentId": "6b0c6993efcc57cc230d376e",
       "title": "Bíblia Sagrada NTLH | SBB | Capa dura ilustrada, Leão Azul",
       "description": "Com um visual moderno e atual, capa dura e texto bíblico na Nova Tradução na Linguagem de Hoje essa edição é indicada especialmente para o público jovem.",
       "price": 28.9,
