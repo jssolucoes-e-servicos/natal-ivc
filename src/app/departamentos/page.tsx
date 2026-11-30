@@ -27,27 +27,19 @@ export default async function DepartamentosIndexPage() {
       <div className="text-center max-w-3xl mx-auto">
         <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-red-950/70 border border-amber-500/30 text-amber-300 text-xs font-semibold mb-4">
           <Sparkles className="w-3.5 h-3.5 text-amber-400" />
-          <span>Ministérios da Igreja Viva em Células</span>
+          <span>DEpartamentos da Igreja Viva em Células</span>
         </div>
         <h1 className="text-3xl sm:text-4xl md:text-5xl font-black text-white mb-4">
           Escolha um Departamento
         </h1>
         <p className="text-base sm:text-lg text-emerald-100/80 leading-relaxed">
-          Cada ministério preparou uma lista especial de necessidades e presentes de Natal.
+          Cada departamento preparou uma lista especial de necessidades e presentes de Natal.
           Selecione o departamento que você deseja abençoar para abrir a lista exclusiva de itens!
         </p>
       </div>
 
       {/* Grade de Cards dos Departamentos */}
-      {activeDepartments.length === 0 ? (
-        <div className="text-center py-16 px-6 rounded-3xl bg-emerald-950/60 border border-amber-500/30">
-          <Gift className="w-14 h-14 text-amber-400 mx-auto mb-4" />
-          <h3 className="text-2xl font-bold text-white mb-2">Todos os presentes já foram abençoados!</h3>
-          <p className="text-emerald-100/80 text-base max-w-lg mx-auto">
-            Agradecemos a todos que participaram da nossa Árvore de Gratidão. Não há mais itens pendentes para apadrinhar no momento.
-          </p>
-        </div>
-      ) : (
+      {activeDepartments.length > 0 && (
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {activeDepartments.map((dept) => {
             const deptGiftsCount = dept.totalAvailableUnits
